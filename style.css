@@ -1,0 +1,287 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+
+body{
+  font-family: sans-serif;
+  
+}
+
+header{
+  display: grid;
+  gap: 30px;
+  border: 1px solid #000;
+  padding: 1.3rem 3rem;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo{
+  font-size: 2rem;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  letter-spacing: -5px;
+
+}
+
+.nav-functions{
+  display: flex;
+  gap: 20px;
+}
+
+.nav-functions > input{
+  width: 400px;
+  height: 50px;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 50px;
+}
+
+.nav-functions > button{
+  background-color: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  
+}
+
+.list-functions{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.list-functions > ul{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+
+}
+
+.list-functions li:hover{
+  color: #999;
+  transition: .2s ease;
+  cursor: pointer;
+}
+
+.hero-main{
+  width: 100%;
+  height: 65vh;
+  background-image: url(img/1920.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #fff;
+  display: flex;
+}
+
+.hero-info{
+  padding: 2rem;
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-info > p{
+  font-size: 1.5rem;
+}
+
+.hero-info > p > .copy{
+  background-color: #fff;
+  color: #000;
+  padding: 5px 10px;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.hero-info > .hero-tittle{
+  font-size: 3rem;
+  letter-spacing: -2px;
+  font-weight: bold;
+}
+
+.hero-info > .hero-second-info{
+  font-size: 1.2rem;
+}
+
+.hero-info > .shop-now{
+  padding: 1rem;
+  background-color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.05rem;
+}
+
+.new-limited, .endurance-supplements, .categories{
+  padding: 2rem;
+  display: grid;
+  gap: 30px;
+}
+
+.new-limited > .title, .endurance-supplements > .title{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.new-limited > .products, .endurance-supplements > .products, .categories{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.new-limited > .products > .product, .endurance-supplements > .products > .product, .categories .categorie{
+  width: 250px;
+  height: 250px;
+  background-color: #aaa;
+} 
+
+.endurance{
+  margin: 2rem;
+  background-image: url(https://getrawnutrition.com/cdn/shop/files/RAW_ENDURANCE_ALPINE_TEXAS-208.webp?v=1745895337&width=1366);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+}
+
+.endurance > .endurance-info{
+  padding: 5rem;
+  color: #fff;
+  position: relative;
+  text-align: right;
+
+}
+
+.endurance-info > span{
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.endurance-info > p{
+  font-size: 1.3rem;
+}
+
+.endurance-supplements{
+  margin-bottom: 2rem;
+}
+
+.categories{
+  background-color: #f5f5f5;
+}
+
+.categorie{
+  border-radius: 10px;
+}
+
+ .categorie-1{
+  background-image: url(https://getrawnutrition.com/cdn/shop/files/PRESQ.webp?v=1745895340&width=563);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.categorie-2{
+  background-image: url(https://getrawnutrition.com/cdn/shop/files/Protein_65493d40-68fb-4c1d-bf45-339620e54a62.webp?v=1745895345&width=563);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.categorie-3{
+  background-image: url(https://getrawnutrition.com/cdn/shop/files/DOM_3ca8f021-dc44-47e6-b749-535f2cfda252.webp?v=1745895343&width=563);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.categorie-4{
+  background-image: url(https://getrawnutrition.com/cdn/shop/files/END2.png?v=1745895935&width=563);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+} 
+
+.categorie-complete > span{
+  display: block;
+  font-weight: bold;
+  text-align: center;
+  padding: 15px;
+  font-size: 1.4rem;
+}
+
+footer{
+  background-color: #000;
+  color: #fff;
+  padding: 2rem;
+}
+
+.footer-principal{
+  display: flex;
+  justify-content: start;
+  gap: 40px;
+}
+
+.footer-principal > .footer-logo{
+  font-size: 2rem;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  letter-spacing: -5px;
+}
+
+.footer-shop > span, .footer-company > span{
+  font-weight: bold;
+}
+
+.footer-shop > ul, .footer-company > ul{
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-contanct-pay{
+  display: grid;
+}
+
+.footer-contanct-pay  button{
+  background-color: transparent;
+  font-size: 1.3rem;
+  color: #fff;
+  border: none;
+}
+
+@media (max-width: 1366px){
+  .hero-main{
+    background-image: url(img/1366.jpg);
+  }
+}
+
+@media (max-width: 1024px){
+  .hero-main{
+    background-image: url(img/1014.jpg);
+  }
+}
+
+@media (max-width: 650px){
+  .hero-main{
+    flex-direction: column;
+    background-image: url(img/Mobile\ version.jpg);
+  }
+}
